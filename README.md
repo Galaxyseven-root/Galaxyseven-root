@@ -1,16 +1,53 @@
-## Hi there 👋
+Hi, I’m Sarulatha M 👋
 
-<!--
-**Galaxyseven-root/Galaxyseven-root** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE Cybersecurity Student | Aspiring Cybersecurity Professional
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m a Computer Science and Engineering student specializing in Cybersecurity. I’m passionate about programming, technology, cybersecurity, and building practical projects.
+
+👩‍💻 About Me
+
+* 🎓 CSE Cybersecurity Student
+* 🔐 Interested in Cybersecurity and Secure Software Development
+* 💻 Passionate about programming and problem-solving
+* 🚀 Learning and building projects to improve my technical skills
+* 🎯 Aspiring to build a career in the technology and cybersecurity field
+
+🛠️ Technologies & Tools
+
+* Programming: Java
+* Cloud: AWS
+* Development Tools: Git, GitHub, Maven
+* Testing: JUnit 5
+* Internship Details: Fundamental Foundations - Cyber Security - December 2026
+  
+📌 Featured Project
+
+Serverless Log Processing with Functional Transformations
+
+An academic project involving:
+
+* Log ingestion and parsing
+* Personally Identifiable Information (PII) masking
+* Rule-based threat detection
+* SIEM JSON export
+* Interactive SOC dashboard
+
+Technologies: Java 21, AWS Lambda, AWS S3, Kinesis, DynamoDB, OpenSearch.
+
+🌱 Current Goals
+
+* Improve my programming skills
+* Learn more about cybersecurity
+* Build real-world projects
+* Develop my problem-solving abilities
+* Prepare for internships and placements
+
+🤝 Connect With Me
+
+* GitHub: @Galaxyseven-root
+
+⸻
+
+⭐ Thanks for visiting my profile!
